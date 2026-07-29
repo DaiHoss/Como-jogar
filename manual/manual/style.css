@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Press+Start+2P&family=VT323&display=swap");
+:root {
+  --cor-papel: #f8fafc;
+  --cor-borda: #64748b;
+  --cor-titulo: #0f172a;
+  --cor-texto: #334155;
+  --cor-detalhes: #2563eb;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+body {
+  background: #27231d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: var(--cor-texto);
+}
+body h1 {
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: 500;
+  font-size: 2.3rem;
+  color: var(--cor-titulo);
+}
+body h2 {
+  font-family: "Pixelify Sans", sans-serif;
+  font-weight: 500;
+  font-size: 1.4rem;
+  color: var(--cor-titulo);
+}
+body p {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 1.3;
+}
+.pagina_esquerda {
+  width: 50%;
+  padding: 25px;
+  position: relative;
+  border-right: 3px solid #334155;
+}
+.pagina_direita {
+  width: 50%;
+  padding: 40px;
+  position: relative;
+  border-right: 3px solid #334155;
+}
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  color: var(--cor-titulo);
+}
+.titulo::before,
+.titulo::after {
+  content: "";
+  flex: 1;
+  height: 3px;
+  background: var(--cor-borda);
+}
+.intro{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.intro img {
+  width: 90px;
+  image-rendering: pixelated;
+}
+.intro p{
+    max-width: 450px;
+}
+.manual {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  border: 8px solid var(--cor-borda);
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.45);
+  background: url(images/6770.jpg), linear-gradient(180deg, #f6edd0, #e8d8a5);
+  background-blend-mode: soft-light;
+}
+.gesto {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 3px solid var(--cor-borda);
+  background:#f7e8c4;
+  backdrop-filter: blur(1px);
+  transition: .25s;
+}
+.gesto:hover{
+    transform: translateX(6px);
+    box-shadow: 5px 5px 0 #334155 ;
+}
+.sprite {
+  width: 128px;
+  height: 128px;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  background-size: 512px 128px;
+  transform-origin: center;
+}
+.sprite2 {
+  width: 128px;
+  height: 128px;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+  background-size: 128px 128px;
+  transform-origin: center;
+}
+.mao-aberta{
+  background-image: url(images/maofechada.png);
+}
+.fechar-mao {
+  background-image: url("images/maofechada.png");
+  animation: fechar_punho 0.6s steps(4) infinite;
+}
+.mao-direita{
+  background-image: url(images/mao-direita.png);
+}
+.mao-esquerda{
+  background-image: url(images/mao-esquerda.png);
+}
+@keyframes fechar_punho {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -512px 0;
+  }
+}
